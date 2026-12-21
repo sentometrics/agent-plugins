@@ -1,0 +1,24 @@
+{
+  "name": "sentometrics",
+  "displayName": "Sentometrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Sentometrics",
+  "description": "Research companies and collections with Sentometrics news, ESG, reputation, financial and ownership evidence.",
+  "author": {
+    "name": "Sentometrics",
+    "url": "https://sentometrics.com"
+  },
+  "homepage": "https://sentometrics.com",
+  "keywords": [
+    "company research",
+    "ESG",
+    "news",
+    "reputation",
+    "collections"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://sentometrics.com/mcp",
+  "privacyPolicyUrl": "https://sentometrics.com/privacy-policy",
+  "termsOfServiceUrl": "https://sentometrics.com/usage-policy",
+  "repository": "https://github.com/sentometrics/agent-plugins"
+}

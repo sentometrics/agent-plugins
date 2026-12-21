@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "Sentometrics": {
+      "type": "http",
+      "url": "https://app.sentometrics.com/mcp",
+      "oauth": {
+        "clientId": "sento-mcp"
+      }
+    }
+  }
+}
